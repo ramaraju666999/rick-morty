@@ -1,0 +1,60 @@
+.container {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.title {
+  font-weight: 800;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 32px;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchField {
+  min-width: 320px;
+}
+
+.statusControl:global(.MuiFormControl-root) {
+  min-width: 160px;
+}
+
+
+.statusLabel {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.statusLabelIcon {
+  font-size: 14px !important;
+}
+
+.skeleton {
+  border-radius: 12px;
+}
+
+.errorBox {
+  margin-bottom: 24px;
+}
+
+.emptyState {
+  text-align: center;
+  margin-top: 64px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}

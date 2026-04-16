@@ -1,0 +1,40 @@
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.media {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.name {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+}
+
+.chip {
+  font-weight: 600 !important;
+  text-transform: capitalize !important;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
